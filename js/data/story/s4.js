@@ -18,7 +18,7 @@
       { t: '登陸比鄰星b（主線）', goto: 'pr_land' },
       { t: '支線：調查脈衝星行星「燈塔之眼」', sub: '消耗燃料 8', req: { noflags: ['pulse_done'], res: { fuel: 8 } }, cost: { res: { fuel: 8 } }, goto: 'TRAVEL:pulsar_pl' },
       { t: '支線：拜訪流浪行星「孤舟」', sub: '消耗燃料 8', req: { noflags: ['rogue_done'], res: { fuel: 8 } }, cost: { res: { fuel: 8 } }, goto: 'TRAVEL:rogue' },
-      { t: '支線：探索半人馬座α C 周邊廢棄前哨', sub: '消耗燃料 5', req: { noflags: ['proxima_outpost'] }, fx: {}, goto: 'proxima_out1' },
+      { t: '支線：探索半人馬座α C 周邊廢棄前哨', sub: '消耗燃料 5', req: { noflags: ['proxima_outpost'], res: { fuel: 5 } }, cost: { res: { fuel: 5 } }, fx: {}, goto: 'proxima_out1' },
       { t: '在晨昏線上空懸停一天，只看日出日落', req: { noflags: ['proxima_watch'] }, fx: {}, goto: 'proxima_watch1' }
     ]},
 

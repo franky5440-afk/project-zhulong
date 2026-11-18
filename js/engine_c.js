@@ -59,7 +59,7 @@
       if (idx !== 'bonus' && c.cost) {
         E.applyFx({
           items: c.cost.items ? Object.fromEntries(Object.entries(c.cost.items).map(([k, v]) => [k, -v])) : undefined,
-          res: c.cost.res
+          res: c.cost.res ? Object.fromEntries(Object.entries(c.cost.res).map(([k, v]) => [k, -v])) : undefined
         });
       }
       E.applyFx(idx === 'bonus' ? c.fx : c.fx);

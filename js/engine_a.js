@@ -16,12 +16,13 @@
       macro: null, ended: null, ngPlus: prev ? (prev.ngPlus || 0) + 1 : 0,
       location: '地球'
     };
+    const bg = UM.DATA.BGS[cfg.bgIdx];
+    if (bg && bg.perk) st.flags[bg.perk] = 1;
     if (prev) {
       st.level = prev.level; st.xp = prev.xp;
       st.inv = Object.assign({}, prev.inv);
       st.res = Object.assign({}, prev.res);
     } else {
-      const bg = UM.DATA.BGS[cfg.bgIdx];
       st.inv[bg.item] = (st.inv[bg.item] || 0) + 1;
       for (const k in bg.scores) st.scores[k] += bg.scores[k];
     }

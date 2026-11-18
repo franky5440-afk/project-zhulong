@@ -22,7 +22,7 @@
       { t: '「如果導航電腦全滅呢？」', fx: { flags: { met_yuri: 1 } }, goto: 'p03z' }
     ]},
     { id: 'p03c', chapter: '序章', speaker: '高志遠', text: '機庫深處傳來敲擊聲。高志遠半個身子埋進引擎短艙，聲音悶悶的：「別碰那根藍管！……哦，是你。」他爬出來，滿手油污，「主引擎是化學火箭，老實但慢。真正的心臟是這台——祝融芯核熱引擎的原型機，冷卻迴路一直鬧脾氣。到了廣寒站還得再調。到時候來幫我？」', choices: [
-      { t: '「算我一個。」', fx: { flags: { met_gao: 1, gao_hint: 1 } }, goto: 'p03z' },
+      { t: '「算我一個。」', sub: '高志遠咧嘴一笑，把維修無人機「蜂鳥」交給你保管', fx: { flags: { met_gao: 1, gao_hint: 1 }, items: { drone: 1 } }, goto: 'p03z' },
       { t: '「你確定這玩意兒不會把我們炸上天？」', fx: { flags: { met_gao: 1, gao_hint: 1 }, scores: { obsession: 1 } }, goto: 'p03z' }
     ]},
     { id: 'p03d', chapter: '序章', speaker: '林醫生・DSA 心理評估官', text: '林醫生的辦公室沒有窗戶，只有全息投影的松林。「最後一次評估，」她把筆記本合上，「不測智商，不測壓力。只問一個問題：當你看著那個洞——邊界、迴聲、未知——你覺得它在看你嗎？」', choices: [
@@ -60,12 +60,12 @@
     { id: 'ec1', chapter: '第一章・天梯與廣寒站', speaker: '', text: '私人通訊艙只有一平米。延遲一秒多，但螢幕亮起的瞬間，光年的謊言就被拆穿了——家就在那裡，近得你能看清對方的黑眼圈。你們聊了什麼不重要。重要的是掛斷之後，你發現自己在笑。', auto: { label: '回到環廊', goto: 'h_moon' }, fx: { scores: { family: 1 }, res: { morale: 12 }, flags: { fam1: 1 } } },
     { id: 'sp1', chapter: '第一章・天梯與廣寒站', speaker: '補給官', text: '補給官推來一隻儲物箱：「深空署的規矩，出太陽系前，把胃先餵成太空人的胃。」', auto: { label: '收下補給', goto: 'h_moon' }, fx: { items: { ration: 2, repair: 1, fuelcell: 1, nutrient_paste: 2, oxygen_can: 1 }, flags: { sup_moon: 1 } } },
     { id: 'moon_walk1', chapter: '第一章・天梯與廣寒站', text: '你穿上輕量化月面服，踏出氣閘。腳下的塵土沒有風吹走，會永遠保留你的腳印——直到下一次隕石雨，或是下一個來的人。地球在頭頂掛著，藍得讓人想哭。你拍了張照，發給家裡：「我在月球上，想你們。」', choices: [
-      { t: '撿一塊月岩帶走', fx: { items: { moon_rock: 1 }, scores: { hope: 1 }, xp: 8 }, goto: 'h_moon' },
-      { t: '只留下腳印，什麼都不帶', fx: { scores: { nihil: 1 }, res: { morale: 5 }, xp: 5 }, goto: 'h_moon' }
+      { t: '撿一塊月岩帶走', fx: { items: { moon_rock: 1 }, scores: { hope: 1 }, xp: 8, flags: { moon_walk: 1 } }, goto: 'h_moon' },
+      { t: '只留下腳印，什麼都不帶', fx: { scores: { nihil: 1 }, res: { morale: 5 }, xp: 5, flags: { moon_walk: 1 } }, goto: 'h_moon' }
     ]},
     { id: 'moon_array1', chapter: '第一章・天梯與廣寒站', speaker: '陣列技師', text: '月球背面的射電陣列是太陽系最安靜的聽眾——地球的電波噪音被月球本體擋住了。技師指著波形圖：「這就是八年前的第一聲迴聲。頻率、相位、編碼……完美得不像自然現象。」', choices: [
-      { t: '申請一份原始數據副本', fx: { items: { first_signal: 1 }, scores: { obsession: 1 }, xp: 10 }, goto: 'h_moon' },
-      { t: '聽完就好，不帶走數據', fx: { scores: { hope: 1 }, res: { morale: 8 }, xp: 6 }, goto: 'h_moon' }
+      { t: '申請一份原始數據副本', fx: { items: { first_signal: 1 }, scores: { obsession: 1 }, xp: 10, flags: { moon_array: 1 } }, goto: 'h_moon' },
+      { t: '聽完就好，不帶走數據', fx: { scores: { hope: 1 }, res: { morale: 8 }, xp: 6, flags: { moon_array: 1 } }, goto: 'h_moon' }
     ]},
 
     { id: 'gq1', chapter: '第一章・天梯與廣寒站', speaker: '高志遠', text: '引擎艙裡瀰漫著冷卻液的甜腥味。高志遠拍了拍祝融芯的外殼：「毛病在二次循環泵，溫度一過閾值就罷工。我有三個方案，都不完美——你來挑，出了事咱倆一起背。」', choices: [

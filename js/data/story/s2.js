@@ -36,8 +36,8 @@
     { id: 'belt_supply', chapter: '第三章・盤古井', speaker: '礦站補給官', text: '「既然是去邊界的船，我們湊點好的給你們。」補給官塞給你一箱特製物資：高濃度營養膏、備用氧氣罐、還有一台他們自己改裝的量子羅盤——「不指北，指機會。」', auto: { label: '收下補給', goto: 'h_belt' }, fx: { items: { nutrient_paste: 3, oxygen_can: 2, quantum_compass: 1, translator: 1 }, flags: { belt_supply_done: 1 }, xp: 10 } },
     { id: 'belt_rep1', chapter: '第三章・盤古井', speaker: '礦工老周', text: '「那是台老古董，MK-7 型採掘機，卡在三號井口快十年了。動力核心還好，是液壓系統壞了——這地兒沒備件。」他遞給你一卷管線圖，「要是你能修好，它屬於你。礦區的規矩：誰修好，誰擁有。」', choices: [
       { t: '用奈米補漏膠和微型製造單元修復', req: { items: { repair: 1, fabricator: 1 } }, fx: { items: { drill: 1, ore: 3 }, flags: { belt_repair: 1 }, xp: 20, res: { morale: 10 } }, goto: 'h_belt' },
-      { t: '拆解取用零件', fx: { items: { part_d: 1, ore: 1 }, xp: 10 }, goto: 'h_belt' },
-      { t: '「這太麻煩了，我們走。」', fx: {}, goto: 'h_belt' }
+      { t: '拆解取用零件', fx: { items: { part_d: 1, ore: 1 }, xp: 10, flags: { belt_repair: 1 } }, goto: 'h_belt' },
+      { t: '「這太麻煩了，我們走。」', fx: { flags: { belt_repair: 1 } }, goto: 'h_belt' }
     ]},
   ]);
 })();

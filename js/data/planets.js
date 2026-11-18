@@ -20,7 +20,7 @@
   seq('pl_pulse_', [
     { text: '三顆岩石行星繞著那座「燈塔」狂奔——一顆毫秒脈衝星。最近的行星被輻射剝去了大氣，表面卻結晶出一層會發光的矽玻璃，隨電波掃射明滅，像整顆星球在眨眼。', choices: [
       { t: '降落採集發光玻璃標本', goto: 'pl_pulse_2' },
-      { t: '遠觀即可。這裡的美有輻射劑量', fx: { scores: { hope: 1 } }, goto: 'ac_hub' },
+      { t: '遠觀即可。這裡的美有輻射劑量', fx: { scores: { hope: 1 }, flags: { pulse_done: 1 } }, goto: 'ac_hub' },
       { t: '嘗試同步脈衝星節奏進行通訊', req: { items: { translator: 1 } }, goto: 'pl_pulse_comm' }
     ]},
     { text: '你帶回一塊「燈塔玻璃」。它在艙內持續發出微光，頻率與脈衝星完全同步。工程師用它做了一盞走廊夜燈，從此沒人再抱怨失眠。', auto: { label: '啟程返航', goto: 'ac_hub' }, fx: { items: { ore: 1, proxima_glass: 1 }, flags: { pulse_done: 1 }, xp: 14, res: { hull: -4 } } },
@@ -30,7 +30,7 @@
   seq('pl_rogue_', [
     { text: '孤舟號流浪行星的冰殼裂縫中冒著地熱蒸汽。熱泉邊緣，化學合成菌落鋪成數公里寬的橙紅色地毯——沒有陽光的星球上，生命照樣找到了出路。', choices: [
       { t: '鑽取冰芯，研究這片無光生態', req: { items: { analyzer: 1 } }, goto: 'pl_rogue_2' },
-      { t: '只留下足跡和敬畏', fx: { scores: { hope: 2 }, res: { morale: 8 } }, goto: 'ac_hub' },
+      { t: '只留下足跡和敬畏', fx: { scores: { hope: 2 }, res: { morale: 8 }, flags: { rogue_done: 1 } }, goto: 'ac_hub' },
       { t: '在熱泉邊建立一個永久觀測站', req: { items: { fabricator: 1 } }, goto: 'pl_rogue_station' }
     ]},
     { text: '冰芯封存了四十億年的代謝紀錄。分析儀吐出的曲線讓科學組沉默了很久：生命比想像中頑強得多。這個結論，後來救了很多人的信念。', auto: { label: '啟程返航', goto: 'ac_hub' }, fx: { items: { ore: 1, rogue_core: 1 }, flags: { rogue_done: 1 }, xp: 18, scores: { hope: 1 } } },
@@ -40,7 +40,7 @@
   seq('pl_trap_', [
     { text: 'TRAPPIST-1e 的晨霧裡立著一排風力機，葉片緩慢切割紅矮星的暗金色光線。這是「新火種」前哨——人類第一個恆星際殖民地，建成二十三年，人口一千一百人。他們看到燼火號時，全島的燈同時閃了三下。那是他們的歡呼方式。', choices: [
       { t: '降落，與殖民者共度一日', goto: 'pl_trap_2' },
-      { t: '軌道互播影像就好，別驚擾他們的節奏', fx: { scores: { hope: 1 } }, goto: 'cm_pre' },
+      { t: '軌道互播影像就好，別驚擾他們的節奏', fx: { scores: { hope: 1 }, flags: { trap_done: 1 } }, goto: 'cm_pre' },
       { t: '協助他們修復老化的生命維繫系統', req: { items: { fabricator: 1, part_d: 1 } }, goto: 'pl_trap_repair' }
     ]},
     { text: '孩子們圍著你們要簽名，彷彿你們是傳說裡的人。村長請你們喝真正的、土壤裡長出來的茶。「地球還好嗎？」他問。你們對視一眼，誰都沒先開口。——臨走時，村長塞給你一枚金屬牌：「給還在路上的船。上面刻的是我們全部人的名字。」', choices: [

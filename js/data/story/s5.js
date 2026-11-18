@@ -9,7 +9,7 @@
       { t: '降低軌道，貼近視界搜尋', sub: '潮汐力與時間膨脹都在等著你', fx: {}, goto: 'bh_trap' },
       { t: '用無人機下去，母艦保持安全距離', req: { items: { drone: 1 } }, fx: {}, goto: 'bh_trap2' },
       { t: '「這不是求救，是誘餌。」全速撤離', fx: {}, goto: 'bh_choice' }
-    ], bonus: { minLevel: 5, t: '✦ 直覺：先錄下訊號做聲紋比對，再決定行動', fx: { flags: { voice_matched: 1 }, xp: 15 }, goto: 'bh_voice' } },
+    ], bonus: { minLevel: 4, t: '✦ 直覺：先錄下訊號做聲紋比對，再決定行動', fx: { flags: { voice_matched: 1 }, xp: 15 }, goto: 'bh_voice' } },
     { id: 'bh_voice', chapter: '第七章・墨淵', text: '聲紋比對跑了一小時，結果在餐會上公開：訊號裡的「倖存者」，聲紋與四十年前犧牲的先行者號船長完全一致——但音節間隔精確到毫秒，是人類喉嚨做不到的均勻。有什麼東西，在用死人的聲音釣活人。全員投票表決的時候，沒有人再看向那個方向超過三秒。', auto: { label: '做出決定', goto: 'bh_choice' }, fx: { scores: { obsession: 1 } } },
     { id: 'bh_trap', chapter: '第七章・墨淵', text: '燼火號壓低軌道，像飛蛾撲向一盞冷的火。信標越來越清晰，然後——同時從十七個方向響起。空間裡張開了看不見的網：某種場把船往視界裡拖。警報、祈禱、高志遠的咒罵混成一團。', choices: [
       { t: '反向全推進！把引擎燒穿!', fx: {}, goto: 'bh_escape' },

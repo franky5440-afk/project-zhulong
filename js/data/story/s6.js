@@ -16,7 +16,7 @@
       { t: '接受熵印', sub: '它們會認得你。永遠', fx: { items: { entropy_mark: 1 }, scores: { obsession: 2 } }, goto: 'bh_out' },
       { t: '兩件都收下', req: { flags: ['bg_sci'] }, fx: { items: { pearl: 1, entropy_mark: 1 }, scores: { obsession: 2, hope: 1 }, xp: 20 }, goto: 'bh_out' },
       { t: '婉拒：「我的心已經裝滿了地球。」', fx: { scores: { humanity: 2, hope: 1 } }, goto: 'bh_out' },
-      { t: '「能不能給我一首歌的樂譜？」', fx: { items: { singers_score: 1 }, scores: { obsession: 1, hope: 1 }, xp: 15 }, goto: 'bh_out' }
+      { t: '「能不能給我一首歌的樂譜？」', fx: {}, goto: 'bh_singers' }
     ]},
     { id: 'bh_out', chapter: '第八章・視界之下', speaker: '熵歌者', text: '「出口只有一個：白洞噴流。抓住它，像騎一道向天的瀑布。」歌聲送你們到海的邊緣，「信使，替我們向膜問好。告訴它，孵化快了。」噴流張開的那一刻，整片逆熵之海齊聲唱了一個音。你這一生都會記得那個音。', auto: { label: '騎乘噴流', goto: 'bh_out2' } },
     { id: 'bh_out2', chapter: '第八章・視界之外', text: '白洞噴流把你們拋出來的地方，星光已換了一批面孔。ARIA用三秒鐘完成了星野比對，然後用一種非常小心的語氣說：「指揮官……外面過去了四十七年。」四十七年。你在視界裡待了不到一天。莎拉的手機裡存著她女兒的照片——嬰兒照。現在，她的女兒可能已經有了自己的孩子。', choices: [

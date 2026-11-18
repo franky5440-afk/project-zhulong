@@ -9,7 +9,7 @@
       UM.Nodes[n.id] = n;
     }
   };
-  UM.VERSION = '1.5.1';
+  UM.VERSION = '1.5.2';
   UM.SAVE_VERSION = 3;
   UM.settings = { fastText: typeof localStorage !== 'undefined' && localStorage.getItem('um_fast_text') === '1' };
 })();

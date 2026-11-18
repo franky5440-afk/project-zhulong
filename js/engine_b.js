@@ -21,7 +21,7 @@
     const s = UM.state;
     if (!cost) return true;
     if (cost.items) for (const id in cost.items) if ((s.inv[id] || 0) < cost.items[id]) return false;
-    if (cost.res) for (const k in cost.res) if ((s.res[k] || 0) + cost.res[k] < 0) return false;
+    if (cost.res) for (const k in cost.res) if ((s.res[k] || 0) < cost.res[k]) return false;
     return true;
   };
   E.applyFx = function (fx) {

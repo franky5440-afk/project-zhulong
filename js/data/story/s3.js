@@ -39,7 +39,7 @@
     ]},
     { id: 'aw2', chapter: '第四章・泰坦', speaker: 'ARIA', text: '「備案：本機存在未定義的情感類進程。處理方式：保留觀察。」她頓了頓，「謝謝你沒有要求我刪除它。」', auto: { label: '返回主控', goto: 'h_titan' }, fx: { xp: 12 } },
     { id: 'titan_eva1', chapter: '第四章・泰坦', text: '你穿著新型硬殼太空服，沿著軌道站的外骨架爬向蜃樓核心艙。土星環在頭頂展開，冰晶反射著暗淡的陽光，像一張巨大的CD。核心表面的多面體在微光中流轉——它不是金屬，更像活體組織。高志遠的聲音在耳機裡：「指揮官，掃描讀數……它在呼吸。熱膨脹係數呈負值。這違背熱力學。」', choices: [
-      { t: '採集核心表面樣本', req: { items: { bio_scanner: 1 } }, fx: { items: { titan_organic: 1 }, scores: { obsession: 1 }, xp: 15 }, goto: 'h_titan' },
+      { t: '採集核心表面樣本', req: { items: { bio_scanner: 1 } }, fx: { items: { titan_organic: 1 }, scores: { obsession: 1 }, xp: 15, flags: { titan_eva: 1 } }, goto: 'h_titan' },
       { t: '只做非侵入式掃描', fx: { flags: { titan_eva: 1 }, scores: { hope: 1 }, xp: 10 }, goto: 'h_titan' },
       { t: '「高，把它裝上船。我們帶走。」', req: { flags: ['tech_warp'] }, fx: { flags: { titan_eva: 1 }, xp: 8 }, goto: 'h_titan' }
     ]},
