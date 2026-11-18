@@ -66,7 +66,7 @@
     { id: 'moon_array1', chapter: '第一章・天梯與廣寒站', speaker: '陣列技師', text: '月球背面的射電陣列是太陽系最安靜的聽眾——地球的電波噪音被月球本體擋住了。技師指著波形圖：「這就是八年前的第一聲迴聲。頻率、相位、編碼……完美得不像自然現象。」', choices: [
       { t: '申請一份原始數據副本', fx: { items: { first_signal: 1 }, scores: { obsession: 1 }, xp: 10 }, goto: 'h_moon' },
       { t: '聽完就好，不帶走數據', fx: { scores: { hope: 1 }, res: { morale: 8 }, xp: 6 }, goto: 'h_moon' }
-    ]},,
+    ]},
 
     { id: 'gq1', chapter: '第一章・天梯與廣寒站', speaker: '高志遠', text: '引擎艙裡瀰漫著冷卻液的甜腥味。高志遠拍了拍祝融芯的外殼：「毛病在二次循環泵，溫度一過閾值就罷工。我有三個方案，都不完美——你來挑，出了事咱倆一起背。」', choices: [
       { t: '用分析儀做流體建模，找出共振點', req: { items: { analyzer: 1 } }, fx: { flags: { gao_good: 1 } }, goto: 'gq2' },
