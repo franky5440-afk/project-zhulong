@@ -1,0 +1,9 @@
+# 不對外提供的維護用檔案
+.git
+.gitignore
+.assetsignore
+wrangler.toml
+AGENTS.md
+HANDOFF.md
+test/
+tools/
